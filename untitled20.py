@@ -40,4 +40,14 @@ if q3=="14":
 else:
     print("incorrect")
 
+#q4
+print("what is 1+1")
+q4=input(str("enter your name"))
+if q4=="2":
+    print("correct")
+    total=total+1
+else:
+    print("incorrect")
+
+
 print("your score is ",total)
